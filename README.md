@@ -9,7 +9,7 @@ Ensure that you have some sort of python and jupyter notebook environment instal
   - **Step 1**: Create a folder you want the file to be.
   - **Step 2**: Open your command line of choice (powershell, cmd, mac alternatives, linux, etc.)
   - **Step 3**: Navigate to project folder with ```cd yourFolderName```
-  - **Step 4**: Clone the repository with ```git clone https://github.com/PatrickErickson4/NeuralNetLesson.git```
+  - **Step 4**: Clone the repository with ```git clone https://github.com/stevenehab2004/NN.git```
   - **Step 5**: Install the dependencies with ```pip install -r requirements.txt```
 
 ## Starting out
